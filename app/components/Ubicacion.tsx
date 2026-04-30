@@ -152,19 +152,10 @@ function InfoPanel() {
       {/* CTA buttons */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <a
-          href="https://maps.google.com/?q=Fco.+Joaquin+Munoz+3342"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-gradient-to-r from-[#6F82F6] to-[#3F5BFF] text-white text-[14px] font-700 shadow-md hover:shadow-[#6F82F6]/30 hover:scale-105 transition-all duration-200"
-        >
-          <Navigation size={16} />
-          Cómo llegar
-        </a>
-        <a
           href="https://wa.me/5491100000000?text=Hola!%20Quisiera%20consultar%20sobre%20turnos"
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl border-2 border-[#AEB8FF] text-[#6F82F6] text-[14px] font-700 hover:bg-[#AEB8FF]/10 transition-all duration-200"
+          className="flex items-center justify-center gap-4 px-5 py-3.5 rounded-2xl border-4 border-[#AEB8FF] text-[#6F82F6] text-[14px] font-700 hover:bg-[#AEB8FF]/10 transition-all duration-200"
         >
           <WhatsAppIcon />
           Escribinos

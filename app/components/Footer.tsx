@@ -40,7 +40,7 @@ export default function Footer() {
             {/* Social links */}
             <div className="flex gap-3">
               <a
-                href="https://instagram.com"
+                href="https://www.instagram.com/dra.marianabrum"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-xl bg-white/8 hover:bg-[#6F82F6]/30 flex items-center justify-center transition-colors"
@@ -117,12 +117,12 @@ export default function Footer() {
                 <div>
                   <p className="text-[13px] text-white/55 mb-0.5">Instagram</p>
                   <a
-                    href="https://instagram.com"
+                    href="https://www.instagram.com/dra.marianabrum"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-[14px] text-white/80 font-500 hover:text-[#AEB8FF] transition-colors"
                   >
-                    @odontologia.brum
+                    @Dra.marianabrum
                   </a>
                 </div>
               </li>
